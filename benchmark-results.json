@@ -1,0 +1,163 @@
+{
+  "generator_version": "1.0.0",
+  "python_version": "3.12.13",
+  "pillow_version": "12.3.0",
+  "numpy_version": "2.5.1",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
+  "logical_cpu_count": 16,
+  "timed_runs": 3,
+  "timing_scope": "resized image to quantised palette grid; chart drawing excluded",
+  "cases": [
+    {
+      "id": "people",
+      "label": "人物照片",
+      "source": "images/people-source.jpg",
+      "source_size": [
+        2000,
+        2000
+      ],
+      "grid_size": [
+        200,
+        200
+      ],
+      "colour_modes": {
+        "cl": {
+          "colour_count": 50,
+          "relative_to_cl_percent": 100.0,
+          "mean_cie76": 9.05,
+          "quantisation_seconds": 0.082
+        },
+        "clm": {
+          "colour_count": 40,
+          "relative_to_cl_percent": 80.0,
+          "mean_cie76": 9.05,
+          "quantisation_seconds": 0.541
+        },
+        "cm": {
+          "colour_count": 30,
+          "relative_to_cl_percent": 60.0,
+          "mean_cie76": 9.06,
+          "quantisation_seconds": 0.416
+        },
+        "cms": {
+          "colour_count": 20,
+          "relative_to_cl_percent": 40.0,
+          "mean_cie76": 9.22,
+          "quantisation_seconds": 0.309
+        },
+        "cs": {
+          "colour_count": 11,
+          "relative_to_cl_percent": 22.0,
+          "mean_cie76": 9.73,
+          "quantisation_seconds": 0.219
+        }
+      },
+      "bw": {
+        "quantisation_seconds": 0.022
+      },
+      "all_modes_end_to_end_seconds": 13.558,
+      "outputs": {
+        "cl": {
+          "chart": "images/benchmarks/people-source_200x200_CL.png",
+          "preview": "images/benchmarks/people-source_200x200_CL_pure.png"
+        },
+        "clm": {
+          "chart": "images/benchmarks/people-source_200x200_CLM.png",
+          "preview": "images/benchmarks/people-source_200x200_CLM_pure.png"
+        },
+        "cm": {
+          "chart": "images/benchmarks/people-source_200x200_CM.png",
+          "preview": "images/benchmarks/people-source_200x200_CM_pure.png"
+        },
+        "cms": {
+          "chart": "images/benchmarks/people-source_200x200_CMS.png",
+          "preview": "images/benchmarks/people-source_200x200_CMS_pure.png"
+        },
+        "cs": {
+          "chart": "images/benchmarks/people-source_200x200_CS.png",
+          "preview": "images/benchmarks/people-source_200x200_CS_pure.png"
+        },
+        "bw": {
+          "chart": "images/benchmarks/people-source_200x200_BW.png",
+          "preview": "images/benchmarks/people-source_200x200_BW_pure.png"
+        }
+      }
+    },
+    {
+      "id": "rabbit",
+      "label": "兔子插画",
+      "source": "images/rabbit-source.png",
+      "source_size": [
+        1024,
+        1024
+      ],
+      "grid_size": [
+        32,
+        50
+      ],
+      "colour_modes": {
+        "cl": {
+          "colour_count": 36,
+          "relative_to_cl_percent": 100.0,
+          "mean_cie76": 3.4,
+          "quantisation_seconds": 0.004
+        },
+        "clm": {
+          "colour_count": 29,
+          "relative_to_cl_percent": 80.6,
+          "mean_cie76": 3.41,
+          "quantisation_seconds": 0.009
+        },
+        "cm": {
+          "colour_count": 22,
+          "relative_to_cl_percent": 61.1,
+          "mean_cie76": 3.45,
+          "quantisation_seconds": 0.008
+        },
+        "cms": {
+          "colour_count": 15,
+          "relative_to_cl_percent": 41.7,
+          "mean_cie76": 3.76,
+          "quantisation_seconds": 0.006
+        },
+        "cs": {
+          "colour_count": 8,
+          "relative_to_cl_percent": 22.2,
+          "mean_cie76": 5.08,
+          "quantisation_seconds": 0.005
+        }
+      },
+      "bw": {
+        "quantisation_seconds": 0.001
+      },
+      "all_modes_end_to_end_seconds": 0.59,
+      "outputs": {
+        "cl": {
+          "chart": "images/benchmarks/rabbit-source_32x50_CL.png",
+          "preview": "images/benchmarks/rabbit-source_32x50_CL_pure.png"
+        },
+        "clm": {
+          "chart": "images/benchmarks/rabbit-source_32x50_CLM.png",
+          "preview": "images/benchmarks/rabbit-source_32x50_CLM_pure.png"
+        },
+        "cm": {
+          "chart": "images/benchmarks/rabbit-source_32x50_CM.png",
+          "preview": "images/benchmarks/rabbit-source_32x50_CM_pure.png"
+        },
+        "cms": {
+          "chart": "images/benchmarks/rabbit-source_32x50_CMS.png",
+          "preview": "images/benchmarks/rabbit-source_32x50_CMS_pure.png"
+        },
+        "cs": {
+          "chart": "images/benchmarks/rabbit-source_32x50_CS.png",
+          "preview": "images/benchmarks/rabbit-source_32x50_CS_pure.png"
+        },
+        "bw": {
+          "chart": "images/benchmarks/rabbit-source_32x50_BW.png",
+          "preview": "images/benchmarks/rabbit-source_32x50_BW_pure.png"
+        }
+      }
+    }
+  ]
+}
