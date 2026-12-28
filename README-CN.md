@@ -1,8 +1,6 @@
 # 拼豆图纸生成器
 
-[English](README.md)
-
-## 用途
+[English](README.md) | 简体中文
 
 `fuse_bead_pattern_generator.py` 可以把普通图片转换为能够逐格照着摆放的拼豆图纸。完整图纸包含：
 

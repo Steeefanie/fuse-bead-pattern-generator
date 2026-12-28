@@ -1,8 +1,6 @@
 # Fuse-bead Pattern Generator
 
-[简体中文](README-CN.md)
-
-## Purpose
+English | [简体中文](README-CN.md)
 
 `fuse_bead_pattern_generator.py` converts an image into a fuse-bead chart that can be followed cell by cell. A full chart contains:
 
