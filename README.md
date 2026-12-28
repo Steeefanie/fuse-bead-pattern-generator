@@ -41,7 +41,7 @@ python -m pip install -r requirements.txt
 Generate all six modes at a fixed height while calculating the width automatically:
 
 ```bash
-python fuse_bead_pattern_generator.py input.png \
+python fuse_bead_pattern_generator.py --input input.png \
   --width auto \
   --height 50 \
   --mode cl clm cm cms cs bw \
@@ -51,7 +51,7 @@ python fuse_bead_pattern_generator.py input.png \
 Generate a pixel-only preview without coordinates, grid lines, codes, or a legend:
 
 ```bash
-python fuse_bead_pattern_generator.py input.png \
+python fuse_bead_pattern_generator.py --input input.png \
   --width auto \
   --height 50 \
   --mode cm \
@@ -155,10 +155,14 @@ results = generate_pixel_art_multi(
 fuse-bead-pattern-generator/
 ├── fuse_bead_pattern_generator.py
 ├── benchmark.py
+├── benchmarks/
+│   ├── __init__.py
+│   └── run.py
 ├── benchmark-results.json
 ├── requirements.txt
 ├── README.md
 ├── README-CN.md
+├── AGENTS.md
 ├── .gitignore
 └── images/
     ├── people-source.jpg
